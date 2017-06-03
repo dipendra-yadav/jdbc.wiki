@@ -1,4 +1,4 @@
-# This code demonstarates   work flow for JDBC
+# This code demonstrates   work flow for JDBC
 
  **_1 Takes  the connection._**
  **_2.Using the connection._**
