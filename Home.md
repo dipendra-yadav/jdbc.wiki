@@ -1,5 +1,6 @@
-********This code demonstarates   work flow for JDBC********
-1 Takes  the connection..
-2.Using the connection..
-3.Closing the connetion..
+# This code demonstarates   work flow for JDBC
+
+ **_1 Takes  the connection._**
+ **_2.Using the connection._**
+ **_3.Closing the connetion._**
 
